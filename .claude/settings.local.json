@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"E:\\\\Zendle\\\\AiKFS\\\\app\" -Recurse | Select-Object FullName | ForEach-Object { $_.FullName.Replace\\(\"E:\\\\Zendle\\\\AiKFS\\\\\", \"\"\\) })",
+      "PowerShell(Get-ChildItem \"E:\\\\Zendle\\\\AiKFS\\\\resources\\\\js\" -Recurse | Select-Object FullName | ForEach-Object { $_.FullName.Replace\\(\"E:\\\\Zendle\\\\AiKFS\\\\\", \"\"\\) })",
+      "PowerShell(Get-ChildItem \"E:\\\\Zendle\\\\AiKFS\\\\database\" -Recurse | Select-Object FullName | ForEach-Object { $_.FullName.Replace\\(\"E:\\\\Zendle\\\\AiKFS\\\\\", \"\"\\) })"
+    ]
+  }
+}
